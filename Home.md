@@ -1,0 +1,19 @@
+Welcome to the LabeledScrewOperationData_MachineLearning wiki!
+
+This repo contains data from different screwing operation types from an industrial-grade screwing robot. The data was collected as a part of a project at Aalborg University. 
+
+The different screwing operations and labels present in the dataset are:
+Normal screwing (N)
+Over tightening (O)
+Under tightening (U)
+Misaligned screwing (MA)
+Misaligned under tightening (MU)
+Misaligned over tightening (MO)
+Lost screw (L)
+No air (NA)
+
+For every operation, 5 types of data are recorded as a function of time. Torque, current, depth, angle, and RPM. 
+
+Feel free to use this data to practice machine learning, as that is its original purpose :D
+
+ 
