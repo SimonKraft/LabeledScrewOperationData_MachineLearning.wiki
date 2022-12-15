@@ -14,6 +14,6 @@ No air (NA)
 
 For every operation, 5 types of data are recorded as a function of time. Torque, current, depth, angle, and RPM. 
 
-Feel free to use this data to practice machine learning, as that is its original purpose :D
+Feel free to use this data to practice machine learning, as that is its original purpose (do remember to reference this repo though).
 
  
