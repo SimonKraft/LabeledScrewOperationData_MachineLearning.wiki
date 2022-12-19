@@ -12,7 +12,7 @@ Missing screw (M),
 Lost screw (L),
 No air (NA)
 
-These are all ground truth labels, as every screwing operation has been inspected to assure they have the correct label.
+These are all ground truth labels, as every screwing operation has been inspected to assure they have the correct label. The label is connected to the folder name, and not the file name. The file name contains only backtracing information.
 
 For every operation, 5 types of data are recorded as a function of time. Torque, current, depth, angle, and RPM. 
 
