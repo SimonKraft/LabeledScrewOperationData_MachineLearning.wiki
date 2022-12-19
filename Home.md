@@ -8,7 +8,7 @@ Over tightening (O),
 Under tightening (U),
 Misaligned screwing (MA),
 Misaligned under tightening (MU),
-Misaligned over tightening (MO),
+Missing screw (M),
 Lost screw (L),
 No air (NA)
 
