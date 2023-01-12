@@ -18,5 +18,5 @@ For every operation, 5 types of data are recorded as a function of time. Torque,
 
 Feel free to use this data to practice machine learning, as that is its original purpose (do remember to reference this repo though).
 
-The repo also contains code for a program that was developed to help the data collection/backtracing/labeling process of the project.
+The repo also contains code for a program that was developed to help the data collection/backtracing/labeling process of the project. The program has a password screen with the password "123".
  
